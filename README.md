@@ -54,4 +54,18 @@ Phasonaut requires Python 3.14 or newer.
    python -c "import sciexplorer, phasonaut.segmentation_tools, phasonaut.api_keys; print('OK')"
    ```
 
-Start the run scripts from inside the `Classical/` or `Quantum/` folder, since results are saved relative to the current directory.
+## Run scripts
+
+There is one run script for each type of system:
+
+- `Classical/statistics_single_run_ClassPhDiagDisc_script.py` for classical spin models
+- `Quantum/statistics_single_run_QuantPhDiagDisc_script.py` for quantum spin models
+
+Each execution performs one complete autonomous exploration of a single model, in which the agent runs simulated experiments, analyzes them, and submits a final phase diagram. Choose the model, the LLM and other settings in the `SET OPTIONS` block at the top of the script.
+
+Start the run scripts from inside the `Classical/` or `Quantum/` folder, since results are saved relative to the current directory. For example:
+
+```bash
+cd Classical
+python statistics_single_run_ClassPhDiagDisc_script.py
+```
