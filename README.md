@@ -1,6 +1,6 @@
 # Phasonaut
 
-LLM framework based on SciExplorer for the autonomous discovery of phase diagrams, presented in:
+LLM-agentic framework based on SciExplorer for the autonomous discovery of phase diagrams, presented in:
 
 R. Amelung, M. Nägele, and F. Marquardt, “Fully Automated Discovery of Phase Diagrams Using Agentic Large Language Models”, arXiv:2611.26749 [cond-mat.stat-mech] (2026).
 
