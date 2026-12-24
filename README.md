@@ -13,7 +13,7 @@ Phasonaut requires Python 3.14 or newer.
 1. Clone the repository together with the SciExplorer submodule:
 
    ```bash
-   git clone --recurse-submodules <this-repository-url> Phasonaut
+   git clone --recurse-submodules https://github.com/R-Amelung/Phasonaut.git Phasonaut
    cd Phasonaut
    ```
 
