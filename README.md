@@ -2,7 +2,7 @@
 
 LLM-agentic framework based on SciExplorer for the autonomous discovery of phase diagrams, presented in:
 
-R. Amelung, M. Nägele, and F. Marquardt, “Fully Automated Discovery of Phase Diagrams Using Agentic Large Language Models”, arXiv:2611.26749 [cond-mat.stat-mech] (2026).
+R. Amelung, M. Nägele, and F. Marquardt, “Fully Automated Discovery of Phase Diagrams Using Agentic Large Language Models”, arXiv:2611.26749 [cond-mat.stat-mech] (2026), https://arxiv.org/abs/2611.26749.
 
 The framework builds on the SciExplorer framework (Phys. Rev. X 16, 031002 (2026)).
 
