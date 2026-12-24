@@ -1,0 +1,4 @@
+[submodule "SciExplorer"]
+	path = SciExplorer
+	url = https://github.com/R-Amelung/SciExplorer.git
+	branch = Phasonaut
